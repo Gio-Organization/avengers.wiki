@@ -1,3 +1,4 @@
 # About page
 
-### para mayor informacion escribame aqui...
+### Para mayor informacion
+[Escribame aquí](Contact)
